@@ -1,0 +1,22 @@
+{
+  "name": "com.abyssmoth.sprite-reference-replacement",
+  "version": "1.0.0",
+  "displayName": "Sprite Reference Replacement",
+  "description": "Editor tool for scanning and replacing serialized Sprite references across scenes, prefabs, animation clips, and other assets.",
+  "unity": "6000.3",
+  "unityRelease": "6f1",
+  "license": "MIT",
+  "keywords": [
+    "rimurudev",
+    "rimuru-dev",
+    "abyssmoth",
+    "sprite",
+    "editor",
+    "replacement"
+  ],
+  "author": {
+    "name": "RimuruDev",
+    "url": "https://github.com/RimuruDev"
+  },
+  "type": "tool"
+}
